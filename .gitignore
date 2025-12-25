@@ -1,0 +1,100 @@
+# =========================
+# .NET
+# =========================
+bin/
+obj/
+out/
+.vs/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.vspscc
+*.vssscc
+*.pidb
+*.svclog
+*.scc
+*.dll
+*.exe
+*.pdb
+*.mdf
+*.ldf
+*.nupkg
+project.lock.json
+artifacts/
+publish/
+
+# User-specific files
+*.rsuser
+*.user
+*.dbmdl
+*.jfm
+
+# Rider
+.idea/
+*.sln.iml
+
+# =========================
+# Node.js / React
+# =========================
+node_modules/
+dist/
+dist-ssr/
+build/
+*.local
+.npm
+.eslintcache
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# OS Generated
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.swp
+*.swo
+*~
+
+# =========================
+# Docker
+# =========================
+.docker/
+
+# =========================
+# Secrets & Credentials
+# =========================
+*.pfx
+*.key
+*.pem
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+secrets.json
+credentials.json

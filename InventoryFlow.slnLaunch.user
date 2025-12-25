@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "Yeni Profil",
+    "Projects": [
+      {
+        "Path": "src\\Services\\Procurement\\InventoryFlow.Procurement.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Services\\Inventory\\InventoryFlow.Inventory.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Services\\Sales\\InventoryFlow.Sales.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Gateways\\InventoryFlow.Gateway\\InventoryFlow.Gateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Services\\Auth\\InventoryFlow.Auth.Api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

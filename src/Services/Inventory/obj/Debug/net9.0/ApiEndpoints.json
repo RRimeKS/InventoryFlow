@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "InventoryFlow.Inventory.Api.Controllers.InventoryController",
+    "Method": "GetAllLots",
+    "RelativePath": "api/inventory/lots",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InventoryFlow.Inventory.Api.Controllers.InventoryController",
+    "Method": "GetStockSummary",
+    "RelativePath": "api/inventory/summary",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

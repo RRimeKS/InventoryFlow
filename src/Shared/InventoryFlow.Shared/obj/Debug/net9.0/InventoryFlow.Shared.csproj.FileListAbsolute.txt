@@ -1,0 +1,11 @@
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\bin\Debug\net9.0\InventoryFlow.Shared.deps.json
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\bin\Debug\net9.0\InventoryFlow.Shared.dll
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\bin\Debug\net9.0\InventoryFlow.Shared.pdb
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\obj\Debug\net9.0\InventoryFlow.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\obj\Debug\net9.0\InventoryFlow.Shared.AssemblyInfoInputs.cache
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\obj\Debug\net9.0\InventoryFlow.Shared.AssemblyInfo.cs
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\obj\Debug\net9.0\InventoryFlow.Shared.csproj.CoreCompileInputs.cache
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\obj\Debug\net9.0\InventoryFlow.Shared.dll
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\obj\Debug\net9.0\refint\InventoryFlow.Shared.dll
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\obj\Debug\net9.0\InventoryFlow.Shared.pdb
+C:\Users\mehme\Desktop\Software\.net\InventoryFlow\src\Shared\InventoryFlow.Shared\obj\Debug\net9.0\ref\InventoryFlow.Shared.dll

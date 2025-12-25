@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "InventoryFlow.Sales.Api.Controllers.SalesController",
+    "Method": "GetAll",
+    "RelativePath": "api/sales",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InventoryFlow.Sales.Api.Controllers.SalesController",
+    "Method": "Create",
+    "RelativePath": "api/sales",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "InventoryFlow.Sales.Api.Features.Orders.Commands.CreateSale.CreateSaleCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InventoryFlow.Sales.Api.Controllers.SalesController",
+    "Method": "GetById",
+    "RelativePath": "api/sales/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
